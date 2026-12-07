@@ -2,7 +2,11 @@
 
 このプロジェクトの主な変更を記録します。版数は [Semantic Versioning](https://semver.org/) に従います。
 
-## [Unreleased]
+## [1.2.0] - 2026-12-07
+
+1.2.0-rc.1 と同じ内容の正式版です（版番号のみ変更）。変更点は 1.2.0-rc.1 までの各項を参照してください。
+
+## [1.2.0-rc.1] - 2026-11-26
 
 ### Added
 - 実 URL を捕捉する Source API（`Weiwudi.register`・`sources`・`source`、Source の `update`・`stats`・`clean`・`remove`）を追加。ラスタ・ベクタ・スタイル・単体ファイルを登録できる
