@@ -382,7 +382,7 @@ The E2E tests verify:
 > Derived from the `engines` field in `package.json` (release-dependent).
 
 - Node.js: `>= 20.0.0`
-- pnpm: `>= 9.0.0` (recommended; npm also works)
+- pnpm: 12.x (recommended; npm also works. CI is pinned to 12.x)
 
 <!-- SECTION 7: Peer Dependencies -->
 ## Peer Dependencies
