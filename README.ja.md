@@ -349,7 +349,7 @@ E2E テストでは以下を検証します:
 > `package.json` の `engines` フィールドから自動抽出（特定のリリースに紐づく値）。
 
 - Node.js: `>= 20.0.0`
-- pnpm: `>= 9.0.0`（推奨・npm も可）
+- pnpm: 12 系（推奨・npm も可。CI も 12 系に固定している）
 
 <!-- SECTION 7: Peer Dependencies -->
 ## Peer Dependencies
