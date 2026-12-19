@@ -55,7 +55,7 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
       vite:
-        specifier: ^7.3.8
+        specifier: ^7.3.7
         version: 7.3.8(@types/node@26.6.5)(terser@5.51.4)
       vite-plugin-dts:
         specifier: ^5.1.0
