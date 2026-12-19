@@ -59,6 +59,10 @@ overrides:
   # cross-spawn: >=7.0.0 <7.1.0 の critical（GHSA-ghv9-86vm-4v8m）。7.1.0 で修正。
   # 親はどれも ^7 を宣言するので、親に限って 7 系のまま下限を上げる
   "eslint>cross-spawn": "^7.1.0"
+  # semver: >=7.0.0 <7.8.6 の medium（ReDoS・Dependabot MaplatEditor#394）。7.8.6 で修正。7.7 系に修正版は無い。
+  # 次の親は ~7.7.x を宣言して 7.7.4 に留まるので、親に限って 7 系のまま 7.8.6 以上へ上げる（7.8 は 7.7 と後方互換の minor）
+  "@microsoft/api-extractor>semver": "^7.8.6"
+  "@rushstack/node-core-library>semver": "^7.8.6"
   # terser: >=5.0.0 <5.51.3 の medium（GHSA-6jpm-p5cq-9q44）。5.51.3 で修正。
   # 親は ^5 を宣言するので、親に限って 5 系のまま下限を上げる
   "@rollup/plugin-terser>terser": "^5.51.3"
